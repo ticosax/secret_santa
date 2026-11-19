@@ -1,4 +1,4 @@
-# Secret Santa for your familly and friends organization
+# Secret Santa for your family and friends organization
 
 ## create config file
 
