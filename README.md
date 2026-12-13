@@ -16,6 +16,7 @@ exclusions = ['alice']
 
 [participants.kevin]
 exclusions = []
+hint = "alice"
 
 [participants.jessica]
 exclusions = []

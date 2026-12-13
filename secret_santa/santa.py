@@ -22,6 +22,8 @@ def assign_pairs(filename):
             per_receiver_vars.setdefault(receiver, []).append(var)
             if receiver in data_giver.get("exclusions", []):
                 model.Add(var == 0)
+            if (hint := data_giver.get("hint")) and receiver == hint:
+                model.Add(var == 1)
 
     for receivers in per_giver_vars.values():
         model.Add(sum(receivers) == 1)
